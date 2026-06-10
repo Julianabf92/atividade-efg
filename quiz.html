@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Cyber Security</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fas fa-lock"></i></div>
+            <div>
+                <h1>CYBER <span>SECURITY</span></h1>
+                <span class="logo-sub">Protegendo o mundo digital</span>
+            </div>
+        </a>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="quiz.html" class="ativo">Quiz</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="quiz">
+            <h2>🧠 Mini Simulado</h2>
+            <p>Teste seus conhecimentos sobre segurança da informação.</p>
+
+            <div class="pergunta">
+                <h3>1. Qual destas é uma senha segura?</h3>
+                <button onclick="verificarResposta('a')">J#9x!pQ2026</button>
+                <button onclick="verificarResposta('b')">123456</button>
+                <button onclick="verificarResposta('c')">juliana123</button>
+                <p id="resultado"></p>
+            </div>
+
+            <div class="pergunta">
+                <h3>2. O que é phishing?</h3>
+                <button onclick="verificarPhishing('a')">Atualização do Windows</button>
+                <button onclick="verificarPhishing('b')">Tentativa de enganar para roubar dados</button>
+                <button onclick="verificarPhishing('c')">Um antivírus</button>
+                <p id="resultadoPhishing"></p>
+            </div>
+
+            <div class="pergunta">
+                <h3>3. Qual é a função de um Firewall?</h3>
+                <button onclick="verificarFirewall('a')">Melhorar a internet</button>
+                <button onclick="verificarFirewall('b')">Bloquear tráfego suspeito</button>
+                <button onclick="verificarFirewall('c')">Criar senhas</button>
+                <p id="resultadoFirewall"></p>
+            </div>
+        </section>
+
+        <section id="dicas">
+            <h2>💡 Dicas de Proteção</h2>
+            <button onclick="mostrarDicas()">Mostrar Dicas</button>
+            <div id="listaDicas" style="display:none;">
+                <ul>
+                    <li>Use autenticação em dois fatores.</li>
+                    <li>Crie senhas fortes e únicas.</li>
+                    <li>Evite clicar em links desconhecidos.</li>
+                    <li>Atualize seus sistemas regularmente.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">
+            <div class="footer-logo-icon"><i class="fas fa-lock"></i></div>
+            <div>
+                <div class="footer-logo-text">CYBER SECURITY</div>
+                <span class="footer-logo-sub">Protegendo o que realmente importa.</span>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>Cyber Security Blog © 2026</p>
+            <p>Desenvolvido por Juliana Barbosa</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
